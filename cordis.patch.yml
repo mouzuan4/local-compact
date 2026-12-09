@@ -1,0 +1,13 @@
+# This bundle is an explicit replacement for the stock AI compaction backend.
+# Exact row IDs were obtained from the current Loader Config inspect provider.
+- id: compaction-basic
+  disabled: true
+- id: command-compact
+  disabled: true
+- insert:
+    - id: local-compact
+      name: local-compact
+      config:
+        maxChars: 12000
+        messageChars: 1600
+        recentMessages: 4
